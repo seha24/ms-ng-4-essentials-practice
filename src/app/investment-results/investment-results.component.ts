@@ -1,5 +1,5 @@
 import { CurrencyPipe } from '@angular/common';
-import { Component, Input, Pipe } from '@angular/core';
+import { Component, Input } from '@angular/core';
 
 @Component({
   selector: 'app-investment-results',
